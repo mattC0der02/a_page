@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/portfolio
+    url: jdbc:postgresql://localhost:5433/portfolio
     username: portfolio_user
     password: portfolio_password
   jpa:
