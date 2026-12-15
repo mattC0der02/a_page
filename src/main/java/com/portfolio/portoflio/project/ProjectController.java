@@ -11,17 +11,15 @@ import java.util.List;
 @RequestMapping("/api/v1/projects")
 public class ProjectController {
 
+    private final ProjectService projectService;
+
+    public ProjectController(ProjectService projectService){
+        this.projectService = projectService;
+    }
+
+
     @GetMapping
     public List<ProjectSummary> getAllProjects(){
-        return List.of(
-                new ProjectSummary(
-                        1L,
-                        "Portfolio backend API",
-                        "aa",
-                        "bb",
-                        List.of("cc", "dd"),
-                        "ee"
-                )
-        );
+        return projectService.getAllProjects();
     }
 }
